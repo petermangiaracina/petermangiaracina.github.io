@@ -38,13 +38,14 @@ a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:
 .workbook-heading{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
 .workbook-heading h2{font-size:clamp(28px,3.4vw,44px);letter-spacing:-1.3px;margin:0}
 .workbooks-intro{max-width:720px;font-size:16px;line-height:1.7;margin:18px 0 28px}
-.workbook-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.workbook-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .workbook-art{background:#e5e2d8;padding:30px 22px;display:flex;justify-content:center;align-items:center;margin:0 0 22px}
-.workbook-art svg{display:block;width:min(100%,292px);height:auto;aspect-ratio:292 / 415;border-radius:25% / 18%;overflow:hidden;box-shadow:0 8px 14px #20221f18}
+.workbook-art svg,.workbook-art img{display:block;width:min(100%,292px);height:auto;aspect-ratio:292 / 415;border-radius:25% / 18%;overflow:hidden;box-shadow:0 8px 14px #20221f18}
 .workbook h3{font-size:24px;letter-spacing:-.7px;margin:0 0 12px}
 .workbook p{font-size:15px;line-height:1.7;margin:0;color:var(--muted)}
 .workbook .eyebrow{color:var(--red);margin-bottom:10px}
 .workbook-access{margin:28px 0 0;padding:16px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.6;color:var(--muted)}
+@media(max-width:1020px){.workbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.workbook-grid{gap:20px}.workbook-art{padding:24px 12px}.workbook h3{font-size:21px}}
 @media(max-width:650px){.workbook-grid{grid-template-columns:1fr;gap:30px}.workbook-art{padding:26px}.workbook-heading{display:block}.workbooks{margin-top:32px}.workbooks-intro{font-size:15px}.workbook p{max-width:55ch}}
 .learning-cycle{background:#e5e2d8;min-height:420px}.learning-cycle svg{position:relative;display:block;width:100%;height:100%;min-height:420px;max-height:560px;padding:12px}@media(max-width:650px){.learning-cycle{min-height:280px}.learning-cycle svg{min-height:280px;padding:4px}}
@@ -96,7 +97,7 @@ a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:
 </div></section>
 <section class="workbooks" id="workbooks" aria-labelledby="workbooks-title">
 <div class="workbook-heading"><h2 id="workbooks-title">The books I teach with</h2></div>
-<p class="workbooks-intro">I have written three workbooks for my students, covering beginning, intermediate and advanced English.</p>
+<p class="workbooks-intro">I have written four workbooks for my students, covering English from beginning through proficient levels.</p>
 <div class="workbook-grid">
 <article class="workbook"><figure class="workbook-art">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="136 256 292 415" role="img" aria-labelledby="book-cover-0" preserveAspectRatio="xMidYMid meet"><title id="book-cover-0">Beginning English — original workbook cover by Peter Mangiaracina</title><image href="images/student-workbooks-original.png" x="0" y="0" width="1563" height="884"/></svg>
@@ -106,7 +107,10 @@ a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:
 </figure><span class="eyebrow">Pre-intermediate to advanced intermediate</span><h3>Intermediate English</h3><p>Builds on basic grammar, with reading comprehension and common phrases in each chapter.</p></article>
 <article class="workbook"><figure class="workbook-art">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1146 255 293 416" role="img" aria-labelledby="book-cover-2" preserveAspectRatio="xMidYMid meet"><title id="book-cover-2">Advanced English — original workbook cover by Peter Mangiaracina</title><image href="images/student-workbooks-original.png" x="0" y="0" width="1563" height="884"/></svg>
-</figure><span class="eyebrow">Advanced intermediate to advanced</span><h3>Advanced English</h3><p>Expands vocabulary and reading comprehension, with advanced grammar points and pronunciation.</p></article></div>
+</figure><span class="eyebrow">Advanced intermediate to advanced</span><h3>Advanced English</h3><p>Expands vocabulary and reading comprehension, with advanced grammar points and pronunciation.</p></article>
+<article class="workbook"><figure class="workbook-art">
+<img src="https://peterm.site/images/proficient-cover.png" width="1055" height="1491" loading="lazy" alt="Proficient workbook cover by Peter Mangiaracina">
+</figure><span class="eyebrow">Advanced to proficient</span><h3>Proficient English</h3><p>Develops precision in English through twelve readings and exercises on vocabulary, collocations, and phrasal verbs.</p></article></div>
 <p class="workbook-access">These are my original teaching materials, available only to current students. Chapters are supplied individually as we work through the book.</p>
 </section>
 
